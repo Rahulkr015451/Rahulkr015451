@@ -1,62 +1,143 @@
-# Rahul K R
-Full-Stack Developer • JavaScript | TypeScript | Python | Dart | C
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:667eea,100:764ba2&text=Hi,%20I'm%20Rahul&fontColor=ffffff&desc=Full-Stack%20Developer%20•%20JavaScript%20•%20TypeScript%20•%20Python&descAlignY=70&animation=fadeIn" />
+</p>
 
-Hi — I’m Rahul K R, a full-stack developer building web and mobile applications, ML prototypes, and end-to-end product features. I focus on delivering clean frontend experiences backed by robust TypeScript/Node.js backends and pragmatic ML experiments.
+<div align="center">
 
-- 🔭 I build full-stack apps and mobile experiences — currently focused on projects like Kulters, Stunet, and Variar.
-- 🌱 I’m learning advanced TypeScript patterns, production ML deployments, and Flutter mobile development.
-- 👯 I’m open to collaborating on full-stack projects, AI + UX experiments, and freelance work.
-- 💬 Ask me about MERN/TypeScript stacks, Flutter/Dart apps, or ML notebooks.
+# Full-Stack Developer | Web & Mobile Enthusiast
 
-Tech & Tools
-- Frontend: React, Next.js, HTML, CSS, TypeScript, JavaScript
-- Backend: Node.js, Express, TypeScript, REST APIs
-- Databases: MongoDB, SQL (varies by project)
-- Mobile: Flutter / Dart
-- ML & Data: Python, Jupyter Notebooks, scikit-learn
-- Other: Git, Docker, VS Code
-
-Featured Projects
-- Kulters — Dart (machinery renting app)  
-  https://github.com/Rahulkr015451/kulters
-
-- Stunet — TypeScript (student network / platform)  
-  https://github.com/Rahulkr015451/stunet
-
-- Variar (variarbakery) — HTML / small-site projects  
-  https://github.com/Rahulkr015451/variarbakery
-
-Other notable projects
-- NexIn-frontend & NexIn-backend (TypeScript full-stack)  
-  https://github.com/Rahulkr015451/NexIn-frontend  
-  https://github.com/Rahulkr015451/NexIn-backend
-
-- mern-stack — MERN starter / demo  
-  https://github.com/Rahulkr015451/mern-stack
-
-- ai-emotion-journal — JavaScript prototype (AI-assisted journaling)  
-  https://github.com/Rahulkr015451/ai-emotion-journal
-
-- talk_to_your_doc — Python (document interaction / assistant)  
-  https://github.com/Rahulkr015451/talk_to_your_doc
-
-- Notebooks: customer-churn-prediction, NKTL-based-text-summmarization, Student-Performance-Analytics
-
-How I work
-- Prototype fast, validate, then refactor toward maintainability and performance.
-- I value clear APIs, developer-friendly README docs, and reproducible setup steps.
-
-Get in touch
-- GitHub: https://github.com/Rahulkr015451
-- LinkedIn: https://www.linkedin.com/in/rahul-kr-85607925b
-- Email: rahulreddykr2004@gmail.com
-- Location: Bangalore
-
-What I can do next
-- Pin 3–6 repositories to your profile that best showcase your full-stack skills (Kulters, Stunet, Variar, NexIn projects are strong picks).
-- Add GitHub Readme Stats or badges (I can generate badge snippets).
-- Create or improve README files for the featured repos (examples, quickstart, screenshots).
+</div>
 
 ---
 
-If you'd like any wording changed or badges added before I finalize, tell me now and I will update the README.
+<h2 align="center" style="color:white;">👨‍💻 About Me</h2>
+
+<div align="center">
+
+<p style="font-size:16px; max-width:700px; margin: 0 auto;">
+Building full-stack web applications, mobile experiences, and ML prototypes. I focus on delivering clean, intuitive frontend experiences backed by robust, scalable backends. Currently exploring advanced TypeScript patterns, production ML deployments, and Flutter mobile development.
+</p>
+
+</div>
+
+<div align="center">
+
+<table>
+  <tr>
+    <td>🔭</td>
+    <td><b>Currently Building</b></td>
+    <td>Full-stack apps with TypeScript & React</td>
+  </tr>
+  <tr>
+    <td>🌱</td>
+    <td><b>Learning</b></td>
+    <td>Advanced TS patterns, ML deployments, Flutter</td>
+  </tr>
+  <tr>
+    <td>👯</td>
+    <td><b>Open To</b></td>
+    <td>Full-stack projects, AI experiments, freelance work</td>
+  </tr>
+  <tr>
+    <td>💬</td>
+    <td><b>Ask Me About</b></td>
+    <td>MERN/TypeScript, Flutter/Dart, ML notebooks</td>
+  </tr>
+  <tr>
+    <td>📍</td>
+    <td><b>Location</b></td>
+    <td>Bangalore, India</td>
+  </tr>
+</table>
+
+</div>
+
+---
+
+<h3 align="center">🛠️ Tech Stack</h3>
+
+<div align="center">
+
+| Category | Technologies |
+|----------|--------------|
+| **Frontend** | React, Next.js, HTML, CSS, TypeScript, JavaScript |
+| **Backend** | Node.js, Express, TypeScript, REST APIs |
+| **Databases** | MongoDB, SQL |
+| **Mobile** | Flutter, Dart |
+| **ML & Data** | Python, Jupyter, scikit-learn |
+| **Tools** | Git, Docker, VS Code |
+
+</div>
+
+---
+
+<h3 align="center">⭐ Featured Projects</h3>
+
+<div align="center">
+
+#### 🔧 **Kulters**
+Dart | Machinery Renting App  
+Full-featured Flutter application for equipment rental  
+[Explore →](https://github.com/Rahulkr015451/kulters)
+
+#### 🌐 **Stunet**
+TypeScript | Student Network Platform  
+Community platform for students to connect and collaborate  
+[Explore →](https://github.com/Rahulkr015451/stunet)
+
+#### 🎨 **Variar Bakery**
+HTML | Portfolio Website  
+Modern, responsive website for local bakery business  
+[Explore →](https://github.com/Rahulkr015451/variarbakery)
+
+---
+
+#### 📚 Other Notable Projects
+
+**NexIn** (Full-Stack)  
+TypeScript MERN application for professional networking  
+[Frontend](https://github.com/Rahulkr015451/NexIn-frontend) | [Backend](https://github.com/Rahulkr015451/NexIn-backend)
+
+**MERN Stack** - Full-stack starter and demo template  
+[Repository →](https://github.com/Rahulkr015451/mern-stack)
+
+**AI Emotion Journal** - AI-assisted journaling with sentiment analysis  
+[Repository →](https://github.com/Rahulkr015451/ai-emotion-journal)
+
+**Talk to Your Doc** - Document interaction assistant built with Python  
+[Repository →](https://github.com/Rahulkr015451/talk_to_your_doc)
+
+**Data Science Notebooks**
+- Customer Churn Prediction
+- NLTK-Based Text Summarization
+- Student Performance Analytics
+
+</div>
+
+---
+
+<h3 align="center">🎯 How I Work</h3>
+
+<div align="center">
+
+- **Prototype Fast** → Validate Ideas → Refactor for Scale
+- **Clean Code** → Developer-Friendly Docs → Reproducible Setup
+- **Performance First** → Scalable Architecture → User-Centric Design
+
+</div>
+
+---
+
+<h3 align="center">📬 Get In Touch</h3>
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-Rahulkr015451-667eea?style=for-the-badge&logo=github)](https://github.com/Rahulkr015451)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rahul%20K%20R-667eea?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/rahul-kr-85607925b)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-667eea?style=for-the-badge&logo=gmail)](mailto:rahulreddykr2004@gmail.com)
+
+</div>
+
+---
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=120&section=footer"/>
